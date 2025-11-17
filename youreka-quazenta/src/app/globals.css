@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f5f9fb;
+  --foreground: #12212f;
+  --primary-100: #e0f4f7;
+  --primary-200: #b6e3ea;
+  --primary-300: #7ac6d4;
+  --primary-400: #39abc0;
+  --primary-500: #0d8aa4;
+  --primary-600: #0a6f86;
+  --primary-700: #08586a;
+  --accent-500: #3fbf80;
+  --accent-600: #2e9d67;
+  --danger-500: #df3e46;
+  --border-subtle: #d5dde4;
+  --background-card: #ffffff;
+  --spacing-unit: 8px;
+  --shadow-card: 0 10px 30px rgba(14, 46, 75, 0.08);
+  --radius-lg: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: #0a161f;
+    --foreground: #f4fbff;
+    --primary-100: #153342;
+    --primary-200: #1e475c;
+    --primary-300: #2a5d78;
+    --primary-400: #327392;
+    --primary-500: #3d8dad;
+    --primary-600: #48a6c7;
+    --primary-700: #52c0e3;
+    --accent-500: #4cd39a;
+    --accent-600: #6ce2b1;
+    --danger-500: #ff6b7a;
+    --border-subtle: #1f2f3b;
+    --background-card: #112331;
+    --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary-500: var(--primary-500);
+  --color-primary-600: var(--primary-600);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-danger-500: var(--danger-500);
+  --color-border-subtle: var(--border-subtle);
+  --color-card: var(--background-card);
+  --font-sans: var(--font-open-sans);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-open-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-heading {
+  font-family: var(--font-roboto), "Segoe UI", Arial, sans-serif;
+}
